@@ -8,7 +8,7 @@ My current project is **One More Shelf**, a roguelike video game I’m building 
 
 In **One More Shelf**, you build a team of toy heroes and guide them through wooden playsets. The heroes battle on their own, and you choose how the team grows between encounters. I share updates on animation and combat design in the devlog.
 
-I use Codex, an AI coding agent, to help me develop and test gameplay features.
+I use AI agents (Codex) to me develop and test gameplay features.
 
 [Read the development notes](https://matthondrakis.github.io/one-more-shelf-devlog/#development) · [Follow the project on GitHub](https://github.com/MattHondrakis/one-more-shelf-devlog)
 
