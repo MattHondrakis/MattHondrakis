@@ -2,7 +2,7 @@
 
 My current project is **One More Shelf**, a roguelike video game I’m building in Godot. I use combat simulations to tune its difficulty and progression.
 
-**[Watch One More Shelf gameplay](https://matthondrakis.github.io/adventuring-party-devlog/#gameplay)** · **[Data analysis projects](#data-analysis)**
+**[Watch One More Shelf gameplay](https://matthondrakis.github.io/one-more-shelf-devlog/#gameplay)** · **[Data analysis projects](#data-analysis)**
 
 ## Game development
 
@@ -10,7 +10,7 @@ In **One More Shelf**, you build a team of toy heroes and guide them through woo
 
 I use Codex, an AI coding agent, to help me develop and test gameplay features.
 
-[Read the development notes](https://matthondrakis.github.io/adventuring-party-devlog/#development) · [Follow the project on GitHub](https://github.com/MattHondrakis/adventuring-party-devlog)
+[Read the development notes](https://matthondrakis.github.io/one-more-shelf-devlog/#development) · [Follow the project on GitHub](https://github.com/MattHondrakis/one-more-shelf-devlog)
 
 ## Data analysis
 
