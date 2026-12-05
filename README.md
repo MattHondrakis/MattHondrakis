@@ -1,17 +1,20 @@
-- 👋 Hi, I’m @MattHondrakis
-- 🧠 I’m interested in Probability/Statistics, Actuarial Science, and Data Science.
-- 🌱 I received a Data Scientist Associate Certification from DataCamp and Google Data Analytics Certificate from Coursera.
-- :trophy: I have a BS in Applied Mathematics from The City College of New York.
-- 📫 How to reach me: hondrakma@gmail.com
+# Hi, I’m Matthew Hondrakis
 
-## Most Recent/Actively working on: 
+I’m building games in Godot and working with data. These days the two overlap when I run combat simulations to see how far a party gets and whether a healing spell goes off in time to matter.
 
-Building apps/websites, currently using vercel: [Website](https://website-rose-theta-10.vercel.app/)
+**[Adventuring Party devlog](https://matthondrakis.github.io/adventuring-party-devlog/)** · **[Data analysis projects](#data-analysis)**
 
-## Datasets I found most interesting:   
-🧩 => Structured Analysis     
-💫 => Unstructered Chronological Analysis     
-💻 => Machine Learning Model     
+## Game development
+
+**Adventuring Party** is my toy-box roguelike auto-battler. Pick two toy heroes, put one in front, and build their abilities as they travel between wooden playsets. The devlog shows the toys hopping on their bases between fights, the Knight’s scarlet slashes, and the Wizard’s healing spells.
+
+[Watch gameplay clips](https://matthondrakis.github.io/adventuring-party-devlog/#development) · [Follow the project on GitHub](https://github.com/MattHondrakis/adventuring-party-devlog)
+
+## Data analysis
+
+I’m interested in probability, statistics, actuarial science, and data science. Here are four datasets I’ve particularly enjoyed working with.
+
+🧩 Structured analysis · 💫 Chronological exploration · 💻 Machine learning model
 
   1. [NYC House Prices](https://github.com/MattHondrakis/DataAnalysis/blob/main/NYC%20House%20Prices/NYCHousePrices.md) *(DataAnalysis)* 💫 💻
       *  **GAM**, **Random Forest** and **Linear Regression** models, predicting prices of Real Estate properties in NYC. The type of property (Condo, Apartment, etc.)
@@ -30,7 +33,15 @@ Building apps/websites, currently using vercel: [Website](https://website-rose-t
       *  **Logistic Regression** model predicting whether a drink is a *Frappuccino* based on sodium (mg). The status of 'Frappuccino' is extracted 
          from the name of the drink using text manipulation.
 
-## Featured Visuals: Click Image to View Analysis
+### Featured data visualizations
+
+Select a chart to read the analysis.
 
 [<img src="https://github.com/MattHondrakis/DataAnalysis/blob/main/Tech%20Stock%20Prices/Tech-Stock-Prices_files/figure-gfm/unnamed-chunk-5-1.png" width=49% height=50%>](https://github.com/MattHondrakis/DataAnalysis/blob/main/Tech%20Stock%20Prices/Tech-Stock-Prices.md) 
 [<img src="https://github.com/MattHondrakis/TidyTuesday/blob/main/2022/11-01-22/Horror-Movies_files/figure-gfm/unnamed-chunk-16-1.png" width=49% height=50%>](https://github.com/MattHondrakis/TidyTuesday/blob/main/2022/11-01-22/Horror-Movies.md)
+
+## Background and contact
+
+I have a BS in Applied Mathematics from The City College of New York. I earned the Data Scientist Associate Certification from DataCamp and the Google Data Analytics Certificate through Coursera.
+
+I also build apps and websites with Vercel. [Personal website](https://website-rose-theta-10.vercel.app/) · [Email me](mailto:hondrakma@gmail.com)
