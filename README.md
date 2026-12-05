@@ -1,12 +1,12 @@
 # Hi, I’m Matthew Hondrakis
 
-I’m building games in Godot and working with data. These days the two overlap when I run combat simulations to see how far a party gets and whether a healing spell goes off in time to matter.
+I’m building games in Godot and working with data. These days the two overlap when I run combat simulations to see how far a party gets.
 
 **[Adventuring Party devlog](https://matthondrakis.github.io/adventuring-party-devlog/)** · **[Data analysis projects](#data-analysis)**
 
 ## Game development
 
-**Adventuring Party** is my toy-box roguelike auto-battler. Pick two toy heroes, put one in front, and build their abilities as they travel between wooden playsets. The devlog shows the toys hopping on their bases between fights, the Knight’s scarlet slashes, and the Wizard’s healing spells.
+**Adventuring Party** is my toy-box roguelike auto-battler. Pick toy heroes, choose their position, and build their abilities as they travel between wooden playsets. The devlog shows the toys hopping on their bases between fights, the Knight’s scarlet slashes, and the Wizard’s healing spells.
 
 [Watch gameplay clips](https://matthondrakis.github.io/adventuring-party-devlog/#development) · [Follow the project on GitHub](https://github.com/MattHondrakis/adventuring-party-devlog)
 
