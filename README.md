@@ -8,6 +8,8 @@ I’m building games in Godot and working with data. These days the two overlap 
 
 **Adventuring Party** is my toy-box roguelike auto-battler. Pick toy heroes, choose their position, and build their abilities as they travel between wooden playsets. The devlog shows the toys hopping on their bases between fights, the Knight’s scarlet slashes, and the Wizard’s healing spells.
 
+I use Codex, an AI coding agent, to help implement abilities in Godot and test how balance changes play out in combat.
+
 [Watch gameplay clips](https://matthondrakis.github.io/adventuring-party-devlog/#development) · [Follow the project on GitHub](https://github.com/MattHondrakis/adventuring-party-devlog)
 
 ## Data analysis
