@@ -1,14 +1,14 @@
 # Hi, I’m Matthew Hondrakis
 
-I’m building games in Godot and working with data. These days the two overlap when I run combat simulations to see how far a party gets.
+I’m building games in Godot and working with data. I use combat simulations to tune difficulty and progression.
 
 **[Adventuring Party devlog](https://matthondrakis.github.io/adventuring-party-devlog/)** · **[Data analysis projects](#data-analysis)**
 
 ## Game development
 
-**Adventuring Party** is my toy-box roguelike auto-battler. Pick toy heroes, choose their position, and build their abilities as they travel between wooden playsets. The devlog shows the toys hopping on their bases between fights, the Knight’s scarlet slashes, and the Wizard’s healing spells.
+**Adventuring Party** is my toy-box roguelike auto-battler. You build a team of toy heroes and guide them through wooden playsets. I share gameplay footage and updates on animation and combat design in the devlog.
 
-I use Codex, an AI coding agent, to help implement abilities in Godot and test how balance changes play out in combat.
+I use Codex, an AI coding agent, to help me develop and test gameplay features.
 
 [Watch gameplay clips](https://matthondrakis.github.io/adventuring-party-devlog/#development) · [Follow the project on GitHub](https://github.com/MattHondrakis/adventuring-party-devlog)
 
