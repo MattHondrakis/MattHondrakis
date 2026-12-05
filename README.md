@@ -1,16 +1,16 @@
 # Hi, I’m Matthew Hondrakis
 
-I’m building games in Godot and working with data. I use combat simulations to tune difficulty and progression.
+My current project is **One More Shelf**, a roguelike video game I’m building in Godot. I use combat simulations to tune its difficulty and progression.
 
-**[Adventuring Party devlog](https://matthondrakis.github.io/adventuring-party-devlog/)** · **[Data analysis projects](#data-analysis)**
+**[Watch One More Shelf gameplay](https://matthondrakis.github.io/adventuring-party-devlog/#gameplay)** · **[Data analysis projects](#data-analysis)**
 
 ## Game development
 
-**Adventuring Party** is my toy-box roguelike auto-battler. You build a team of toy heroes and guide them through wooden playsets. I share gameplay footage and updates on animation and combat design in the devlog.
+In **One More Shelf**, you build a team of toy heroes and guide them through wooden playsets. The heroes battle on their own, and you choose how the team grows between encounters. I share updates on animation and combat design in the devlog.
 
 I use Codex, an AI coding agent, to help me develop and test gameplay features.
 
-[Watch gameplay clips](https://matthondrakis.github.io/adventuring-party-devlog/#development) · [Follow the project on GitHub](https://github.com/MattHondrakis/adventuring-party-devlog)
+[Read the development notes](https://matthondrakis.github.io/adventuring-party-devlog/#development) · [Follow the project on GitHub](https://github.com/MattHondrakis/adventuring-party-devlog)
 
 ## Data analysis
 
