@@ -35,13 +35,6 @@ I’m interested in probability, statistics, actuarial science, and data science
       *  **Logistic Regression** model predicting whether a drink is a *Frappuccino* based on sodium (mg). The status of 'Frappuccino' is extracted 
          from the name of the drink using text manipulation.
 
-### Featured data visualizations
-
-Select a chart to read the analysis.
-
-[<img src="https://github.com/MattHondrakis/DataAnalysis/blob/main/Tech%20Stock%20Prices/Tech-Stock-Prices_files/figure-gfm/unnamed-chunk-5-1.png" width=49% height=50%>](https://github.com/MattHondrakis/DataAnalysis/blob/main/Tech%20Stock%20Prices/Tech-Stock-Prices.md) 
-[<img src="https://github.com/MattHondrakis/TidyTuesday/blob/main/2022/11-01-22/Horror-Movies_files/figure-gfm/unnamed-chunk-16-1.png" width=49% height=50%>](https://github.com/MattHondrakis/TidyTuesday/blob/main/2022/11-01-22/Horror-Movies.md)
-
 ## Background and contact
 
 I have a BS in Applied Mathematics from The City College of New York. I earned the Data Scientist Associate Certification from DataCamp and the Google Data Analytics Certificate through Coursera.
