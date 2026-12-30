@@ -2,7 +2,7 @@
 
 My current project is **One More Shelf**, a roguelike video game I’m building in Godot. I use combat simulations to tune its difficulty and progression.
 
-**[Watch the latest One More Shelf gameplay](https://matthondrakis.github.io/one-more-shelf-devlog/#gameplay)** · **[Data analysis projects](#data-analysis)**
+**[Watch the latest One More Shelf gameplay](https://matthondrakis.github.io/one-more-shelf-devlog/?v=207c575#legendary-skills)** · **[Data analysis projects](#data-analysis)**
 
 ## Game development
 
