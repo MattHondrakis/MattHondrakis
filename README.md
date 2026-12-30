@@ -2,11 +2,15 @@
 
 My current project is **One More Shelf**, a roguelike video game I’m building in Godot. I use combat simulations to tune its difficulty and progression.
 
-**[Watch One More Shelf gameplay](https://matthondrakis.github.io/one-more-shelf-devlog/#gameplay)** · **[Data analysis projects](#data-analysis)**
+**[Watch the latest One More Shelf gameplay](https://matthondrakis.github.io/one-more-shelf-devlog/#gameplay)** · **[Data analysis projects](#data-analysis)**
 
 ## Game development
 
-In **One More Shelf**, you build a team of toy heroes and guide them through wooden playsets. The heroes battle on their own, and you choose how the team grows between encounters. I share updates on animation and combat design in the devlog.
+In **One More Shelf**, you guide a team of toy heroes through wooden playsets. They battle on their own, and you choose how they grow between encounters.
+
+I added [210 Legendary skill combinations](https://matthondrakis.github.io/one-more-shelf-devlog/#legendary-skills) for the Knight, Wizard and Archer. In the gameplay clip, the Archer uses **Silken Hunt**. Her first arrow slows an enemy so the second deals extra damage.
+
+The battle clock now pauses for each action, giving the Knight time to recoil from a hit before swinging back. I replayed the same fights at 30, 60 and 120 frames per second to verify that attack order and damage stayed consistent.
 
 I use AI agents (Codex) to assist in development and testing of gameplay features.
 
